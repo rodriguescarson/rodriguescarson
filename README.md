@@ -33,14 +33,11 @@ London, UK · right to work in the UK, no sponsorship needed.
 
 <table>
 <tr>
-<td width="33%"><a href="https://carsonrodrigues.com/projects/phiny"><img src="https://carsonrodrigues.com/projects/phiny-dashboard.png" alt="Phiny.ai learner dashboard with training progress cards" /></a></td>
-<td width="33%"><a href="https://carsonrodrigues.com/projects/northway"><img src="https://carsonrodrigues.com/projects/northway-banner.png" alt="Northway: the virtual caddie, with Andy North beside the app on a phone and watch" /></a></td>
-<td width="33%"><a href="https://carsonrodrigues.com/projects/celabe"><img src="https://carsonrodrigues.com/projects/celabe-hero.webp" alt="CELABE home page: Life. Celebrated." /></a></td>
+<td width="34%" rowspan="2" align="center"><a href="https://carsonrodrigues.com/projects/phiny"><img src="https://carsonrodrigues.com/projects/phiny-dashboard.png" width="100%" alt="Phiny.ai learner dashboard with training progress cards" /></a><br/><sub>Phiny.ai</sub></td>
+<td width="66%" align="center"><a href="https://carsonrodrigues.com/projects/northway"><img src="https://carsonrodrigues.com/projects/northway-banner.png" width="100%" alt="Northway: the virtual caddie, with Andy North beside the app on a phone and watch" /></a><br/><sub>Northway Tech</sub></td>
 </tr>
 <tr>
-<td align="center"><sub>Phiny.ai</sub></td>
-<td align="center"><sub>Northway Tech</sub></td>
-<td align="center"><sub>CELABE</sub></td>
+<td align="center"><a href="https://carsonrodrigues.com/projects/brillianse"><b>Brillianse AI</b></a><br/>Launched publicly by Telangana's IT & Industries Minister, October 2026<br/><sub>4,735 students live · 12 campuses · 7.6M exam answers · <a href="https://www.newindianexpress.com/cities/hyderabad/2026/Oct/12/it-industries-minister-sridhar-launches-hyderabad-developed-brilliance-ai">press</a></sub></td>
 </tr>
 </table>
 
@@ -55,6 +52,8 @@ London, UK · right to work in the UK, no sponsorship needed.
 Long-form write-ups of each: [case studies](https://carsonrodrigues.com/case-studies).
 
 ## Apps I've built and shipped
+
+<p align="center"><a href="https://carsonrodrigues.com/projects/celabe"><img src="https://carsonrodrigues.com/projects/celabe-hero.webp" width="70%" alt="CELABE home page: Life. Celebrated. Plan your perfect celebration" /></a></p>
 
 | | App | What it does | Get it |
 | :---: | --- | --- | --- |
